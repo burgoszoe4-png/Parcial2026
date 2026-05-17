@@ -1,1 +1,8 @@
-# Parcial2026
+Zoe Camila Burgos
+
+
+Primer Parcial - Informática General 
+
+
+
+Artes Multimediales - UNA
